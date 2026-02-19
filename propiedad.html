@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Loft Downtown | Rentals AW</title>
+    <meta name="description" content="The Loft Downtown - Moderno apartamento de lujo en Centro Histórico, Panamá. 2 habitaciones, WiFi, A/C, parking. Desde $120/noche. Reserva ahora.">
+    <meta name="keywords" content="loft downtown panama, apartamento casco viejo, alquiler centro historico">
+    <link rel="canonical" href="https://rentalsaw.com/propiedad.html">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LodgingReservation",
+      "name": "The Loft Downtown",
+      "description": "Moderno loft en el corazón del Centro Histórico de Panamá con diseño industrial y acabados premium",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Centro Histórico",
+        "addressLocality": "Panamá",
+        "addressRegion": "Provincia de Panamá",
+        "addressCountry": "PA"
+      },
+      "priceRange": "$120 USD por noche",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.98",
+        "reviewCount": "84"
+      }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563EB',
+                        dark: '#0F172A',
+                        light: '#F8FAFC',
+                        accent: '#3B82F6',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-light text-dark overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.location.href='index.html'">
+                    <div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white font-bold text-xl">R</div>
+                    <span class="font-bold text-2xl tracking-tight text-dark">Rentals <span class="text-primary">AW</span></span>
+                </div>
+
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary transition font-medium">Inicio</a>
+                    <a href="propiedades.html" class="text-gray-600 hover:text-primary transition font-medium">Estadías</a>
+                    <a href="propietarios.html" class="text-gray-600 hover:text-primary transition font-medium">Para Propietarios</a>
+                    <a href="faq.html" class="text-gray-600 hover:text-primary transition font-medium">FAQ</a>
+                    <a href="contacto.html" class="bg-dark text-white px-6 py-2.5 rounded-full hover:bg-primary transition shadow-lg">Contacto</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" aria-label="Abrir menú" class="text-dark hover:text-primary focus-visible:ring-2 focus-visible:ring-primary rounded-lg p-1">
+                        <i class="fa-solid fa-bars text-2xl" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1 shadow-lg">
+                <a href="index.html" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Inicio</a>
+                <a href="propiedades.html" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Estadías</a>
+                <a href="propietarios.html" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Soy Propietario</a>
+                <a href="faq.html" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">FAQ</a>
+                <a href="contacto.html" class="block px-3 py-3 text-base font-medium text-white bg-primary rounded-md mt-2 text-center">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Property Gallery -->
+    <section class="pt-24 pb-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <!-- Breadcrumb -->
+            <nav class="flex items-center gap-2 text-sm text-gray-500 mb-6" data-aos="fade-down">
+                <a href="index.html" class="hover:text-primary">Inicio</a>
+                <i class="fa-solid fa-chevron-right text-xs"></i>
+                <a href="propiedades.html" class="hover:text-primary">Propiedades</a>
+                <i class="fa-solid fa-chevron-right text-xs"></i>
+                <span class="text-dark font-medium">The Loft Downtown</span>
+            </nav>
+
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                <!-- Main Image -->
+                <div class="relative h-96 md:h-[500px] rounded-2xl overflow-hidden" data-aos="fade-right">
+                    <img id="gallery-main" 
+                         src="https://a0.muscache.com/im/pictures/hosting/Hosting-1566334745882566649/original/20633c27-5bcc-46fa-88bc-6df5975d8468.jpeg?im_w=1200" 
+                         alt="The Loft Downtown - Vista principal" 
+                         width="1200" height="800"
+                         class="w-full h-full object-cover transition-opacity duration-300">
+                    <div class="absolute top-4 left-4 bg-primary text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                        <i class="fa-solid fa-star text-yellow-300 mr-1"></i> 4.98
+                    </div>
+                    <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-4 py-2 rounded-full text-sm font-bold shadow-lg cursor-pointer hover:bg-white transition">
+                        <i class="fa-regular fa-heart text-primary mr-1"></i> Guardar
+                    </div>
+                </div>
+
+                <!-- Thumbnails Grid -->
+                <div class="grid grid-cols-2 gap-4" data-aos="fade-left">
+                    <div class="gallery-thumb active h-60 rounded-xl overflow-hidden cursor-pointer">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1566334745882566649/original/20633c27-5bcc-46fa-88bc-6df5975d8468.jpeg?im_w=1200" 
+                             alt="Sala principal" 
+                             width="600" height="400"
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-thumb h-60 rounded-xl overflow-hidden cursor-pointer">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1404678574963729594/original/68bd3758-7877-43f8-b227-fda463c93576.jpeg?im_w=1200" 
+                             alt="Dormitorio" 
+                             width="600" height="400"
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-thumb h-60 rounded-xl overflow-hidden cursor-pointer">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1345238590571061427/original/4f321474-fa9a-4ec6-b2ee-fa233c634ce9.jpeg?im_w=1200" 
+                             alt="Cocina" 
+                             width="600" height="400"
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="gallery-thumb h-60 rounded-xl overflow-hidden cursor-pointer relative">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1468542877963810322/original/b06f4367-c467-452c-8b30-521965a53414.jpeg?im_w=1200" 
+                             alt="Baño" 
+                             width="600" height="400"
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center cursor-pointer hover:bg-black/50 transition">
+                            <span class="text-white font-semibold"><i class="fa-solid fa-images mr-2"></i>Ver todas las fotos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Details -->
+    <section class="py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <!-- Left Column - Details -->
+                <div class="lg:col-span-2">
+                    <!-- Header -->
+                    <div class="mb-8" data-aos="fade-up">
+                        <h1 class="text-3xl md:text-4xl font-bold mb-4">The Loft Downtown</h1>
+                        <div class="flex flex-wrap items-center gap-4 text-gray-600">
+                            <span><i class="fa-solid fa-location-dot text-primary mr-1"></i> Centro Histórico, Panamá</span>
+                            <span class="hidden sm:inline">•</span>
+                            <span><i class="fa-solid fa-bed mr-1"></i> 2 Habitaciones</span>
+                            <span class="hidden sm:inline">•</span>
+                            <span><i class="fa-solid fa-bath mr-1"></i> 2 Baños</span>
+                            <span class="hidden sm:inline">•</span>
+                            <span><i class="fa-solid fa-users mr-1"></i> 4 Huéspedes</span>
+                        </div>
+                    </div>
+
+                    <!-- Highlights -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex flex-col items-center p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                            <i class="fa-solid fa-medal text-2xl text-primary mb-2"></i>
+                            <span class="text-sm font-medium text-center">Superanfitrión</span>
+                        </div>
+                        <div class="flex flex-col items-center p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                            <i class="fa-solid fa-key text-2xl text-primary mb-2"></i>
+                            <span class="text-sm font-medium text-center">Check-in digital</span>
+                        </div>
+                        <div class="flex flex-col items-center p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                            <i class="fa-solid fa-calendar-check text-2xl text-primary mb-2"></i>
+                            <span class="text-sm font-medium text-center">Cancelación flexible</span>
+                        </div>
+                        <div class="flex flex-col items-center p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                            <i class="fa-solid fa-wifi text-2xl text-primary mb-2"></i>
+                            <span class="text-sm font-medium text-center">WiFi rápido</span>
+                        </div>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 mb-8" data-aos="fade-up" data-aos-delay="150">
+                        <h2 class="text-2xl font-bold mb-4">Sobre este espacio</h2>
+                        <div class="prose text-gray-600 max-w-none">
+                            <p class="mb-4">
+                                Moderno loft en el corazón del Centro Histórico de Panamá. Este espacio ha sido diseñado pensando en el viajero moderno que busca 
+                                comodidad, estilo y ubicación privilegiada.
+                            </p>
+                            <p class="mb-4">
+                                El diseño industrial con acabados premium crea un ambiente único y sofisticado. Techos altos, ventanales de piso a techo 
+                                y mobiliario cuidadosamente seleccionado hacen de este loft un espacio verdaderamente especial.
+                            </p>
+                            <p>
+                                Ubicado a pasos de los mejores restaurantes, cafeterías y puntos de interés cultural. Perfecto para estancias de 
+                                negocios o escapadas románticas.
+                            </p>
+                        </div>
+                        <button class="mt-4 text-primary font-semibold hover:underline">Mostrar más <i class="fa-solid fa-chevron-down ml-1"></i></button>
+                    </div>
+
+                    <!-- Amenities -->
+                    <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 mb-8" data-aos="fade-up" data-aos-delay="200">
+                        <h2 class="text-2xl font-bold mb-6">Lo que ofrece este lugar</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="flex items-center gap-3 p-3">
+                                <i class="fa-solid fa-wifi text-xl text-primary w-8"></i>
+                                <span>WiFi de alta velocidad</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3">
+                                <i class="fa-solid fa-car text-xl text-primary w-8"></i>
+                                <span>Estacionamiento gratuito</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3">
+                                <i class="fa-solid fa-snowflake text-xl text-primary w-8"></i>
+                                <span>Aire acondicionado</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3">
+                                <i class="fa-solid fa-tv text-xl text-primary w-8"></i>
+                                <span>Smart TV 55"</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3">
+                                <i class="fa-solid fa-utensils text-xl text-primary w-8"></i>
+                                <span>Cocina equipada</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3">
+                                <i class="fa-solid fa-mug-hot text-xl text-primary w-8"></i>
+                                <span>Cafetera Nespresso</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3">
+                                <i class="fa-solid fa-shirt text-xl text-primary w-8"></i>
+                                <span>Lavadora y secadora</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3">
+                                <i class="fa-solid fa-dumbbell text-xl text-primary w-8"></i>
+                                <span>Acceso a gimnasio</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3">
+                                <i class="fa-solid fa-shield-halved text-xl text-primary w-8"></i>
+                                <span>Seguridad 24/7</span>
+                            </div>
+                            <div class="flex items-center gap-3 p-3">
+                                <i class="fa-solid fa-elevator text-xl text-primary w-8"></i>
+                                <span>Elevador</span>
+                            </div>
+                        </div>
+                        <button class="mt-6 border-2 border-dark text-dark px-6 py-3 rounded-lg font-semibold hover:bg-dark hover:text-white transition w-full md:w-auto">
+                            Mostrar los 24 servicios
+                        </button>
+                    </div>
+
+                    <!-- Reviews -->
+                    <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 mb-8" data-aos="fade-up" data-aos-delay="250">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-star text-2xl text-primary"></i>
+                                <span class="text-3xl font-bold">4.98</span>
+                            </div>
+                            <span class="text-gray-500">•</span>
+                            <span class="text-gray-600">84 reseñas</span>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="border-b md:border-b-0 md:border-r border-gray-100 pb-6 md:pb-0 md:pr-6">
+                                <div class="flex items-start gap-4">
+                                    <img src="https://i.pravatar.cc/150?u=10" alt="María González" width="48" height="48" loading="lazy" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-bold">María González</h4>
+                                        <p class="text-sm text-gray-400">Hace 2 semanas</p>
+                                        <div class="flex text-yellow-400 text-sm my-2">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <p class="text-gray-600 text-sm">"Increíble apartamento! La ubicación es perfecta, todo estaba impecable y el check-in fue súper fácil. Definitivamente volveré."</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex items-start gap-4">
+                                    <img src="https://i.pravatar.cc/150?u=11" alt="Roberto Silva" width="48" height="48" loading="lazy" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-bold">Roberto Silva</h4>
+                                        <p class="text-sm text-gray-400">Hace 1 mes</p>
+                                        <div class="flex text-yellow-400 text-sm my-2">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <p class="text-gray-600 text-sm">"Excelente para viajes de negocios. El WiFi rápido y el escritorio de trabajo fueron perfectos. Muy recomendado."</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="mt-6 border-2 border-dark text-dark px-6 py-3 rounded-lg font-semibold hover:bg-dark hover:text-white transition w-full md:w-auto">
+                            Mostrar todas las reseñas
+                        </button>
+                    </div>
+
+                    <!-- Location -->
+                    <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="300">
+                        <h2 class="text-2xl font-bold mb-4">¿Dónde vas a estar?</h2>
+                        <p class="text-gray-600 mb-4">Centro Histórico, Panamá, Provincia de Panamá</p>
+                        <div class="h-64 bg-gray-200 rounded-xl overflow-hidden relative">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.7628396758394!2d-79.5344226847796!3d8.983394393548094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8faca8f1fde9539f%3A0x87e1e0f51bda6732!2sCasco%20Viejo%2C%20Panam%C3%A1!5e0!3m2!1ses!2spa!4v1234567890"
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <p class="mt-4 text-gray-600 text-sm">
+                            El Centro Histórico de Panamá es el corazón cultural de la ciudad. Aquí encontrarás restaurantes de clase mundial, 
+                            boutiques únicas y la historia viva de Panamá.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column - Booking Card -->
+                <div class="lg:col-span-1">
+                    <div class="sticky top-24 bg-white rounded-2xl shadow-xl border border-gray-100 p-6" data-aos="fade-left">
+                        <div class="flex items-baseline justify-between mb-6">
+                            <div>
+                                <span class="text-3xl font-bold">$120</span>
+                                <span class="text-gray-500">/ noche</span>
+                            </div>
+                            <div class="flex items-center gap-1">
+                                <i class="fa-solid fa-star text-primary"></i>
+                                <span class="font-semibold">4.98</span>
+                            </div>
+                        </div>
+
+                        <!-- Date Picker -->
+                        <div class="border border-gray-300 rounded-t-xl overflow-hidden">
+                            <div class="grid grid-cols-2">
+                                <div class="p-3 border-r border-gray-300 cursor-pointer hover:bg-gray-50">
+                                    <label class="block text-xs font-bold uppercase text-gray-500">Llegada</label>
+                                    <input type="date" class="w-full bg-transparent outline-none text-sm">
+                                </div>
+                                <div class="p-3 cursor-pointer hover:bg-gray-50">
+                                    <label class="block text-xs font-bold uppercase text-gray-500">Salida</label>
+                                    <input type="date" class="w-full bg-transparent outline-none text-sm">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Guests -->
+                        <div class="border border-t-0 border-gray-300 rounded-b-xl p-3 mb-4">
+                            <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Huéspedes</label>
+                            <select class="w-full bg-transparent outline-none text-sm">
+                                <option>1 huésped</option>
+                                <option>2 huéspedes</option>
+                                <option>3 huéspedes</option>
+                                <option>4 huéspedes</option>
+                            </select>
+                        </div>
+
+                        <!-- Reserve Button -->
+                        <a href="https://wa.me/50763554238?text=Hola!%20Estoy%20interesado%20en%20reservar%20The%20Loft%20Downtown" 
+                           target="_blank" 
+                           class="block w-full bg-primary hover:bg-blue-600 text-white text-center py-4 rounded-xl font-bold text-lg shadow-lg shadow-blue-500/30 transition transform hover:-translate-y-0.5 mb-4">
+                            Reservar ahora
+                        </a>
+
+                        <p class="text-center text-gray-500 text-sm mb-6">No se te cobrará aún</p>
+
+                        <!-- Price Breakdown -->
+                        <div class="space-y-3 text-sm border-b border-gray-100 pb-4 mb-4">
+                            <div class="flex justify-between">
+                                <span class="underline">$120 x 5 noches</span>
+                                <span>$600</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="underline">Tarifa de limpieza</span>
+                                <span>$50</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="underline">Tarifa de servicio</span>
+                                <span>$85</span>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-between font-bold text-lg">
+                            <span>Total</span>
+                            <span>$735</span>
+                        </div>
+
+                        <!-- Contact -->
+                        <div class="mt-6 pt-6 border-t border-gray-100 text-center">
+                            <p class="text-sm text-gray-500 mb-2">¿Tienes preguntas?</p>
+                            <a href="https://wa.me/50763554238" target="_blank" class="text-primary font-semibold hover:underline">
+                                <i class="fa-brands fa-whatsapp mr-1"></i> Contactar anfitrión
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Similar Properties -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-2xl md:text-3xl font-bold mb-8" data-aos="fade-up">También te puede interesar</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="property-card group rounded-2xl overflow-hidden shadow-lg bg-white" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1404678574963729594/original/68bd3758-7877-43f8-b227-fda463c93576.jpeg?im_w=1200" 
+                             alt="Minimalist Studio" 
+                             width="600" height="400"
+                             class="w-full h-full object-cover transition duration-500">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-full text-xs font-bold">
+                            <i class="fa-solid fa-star text-yellow-400"></i> 4.95
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold mb-1">Minimalist Studio</h3>
+                        <p class="text-gray-500 text-sm mb-3">Zona Financiera</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$85 <span class="text-gray-400 text-sm font-normal">/ noche</span></span>
+                            <a href="propiedad.html" class="text-primary font-semibold text-sm hover:underline">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="property-card group rounded-2xl overflow-hidden shadow-lg bg-white" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1345238590571061427/original/4f321474-fa9a-4ec6-b2ee-fa233c634ce9.jpeg?im_w=1200" 
+                             alt="Sky View Penthouse" 
+                             width="600" height="400"
+                             class="w-full h-full object-cover transition duration-500">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-full text-xs font-bold">
+                            <i class="fa-solid fa-star text-yellow-400"></i> 5.0
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold mb-1">Sky View Penthouse</h3>
+                        <p class="text-gray-500 text-sm mb-3">Zona Norte</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$250 <span class="text-gray-400 text-sm font-normal">/ noche</span></span>
+                            <a href="propiedad.html" class="text-primary font-semibold text-sm hover:underline">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="property-card group rounded-2xl overflow-hidden shadow-lg bg-white" data-aos="fade-up" data-aos-delay="300">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1468542877963810322/original/b06f4367-c467-452c-8b30-521965a53414.jpeg?im_w=1200" 
+                             alt="Urban Retreat" 
+                             width="600" height="400"
+                             class="w-full h-full object-cover transition duration-500">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-full text-xs font-bold">
+                            <i class="fa-solid fa-star text-yellow-400"></i> 4.92
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold mb-1">Urban Retreat</h3>
+                        <p class="text-gray-500 text-sm mb-3">Centro Histórico</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold">$135 <span class="text-gray-400 text-sm font-normal">/ noche</span></span>
+                            <a href="propiedad.html" class="text-primary font-semibold text-sm hover:underline">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-4 cursor-pointer" onclick="window.location.href='index.html'">
+                        <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-bold">R</div>
+                        <span class="font-bold text-xl text-dark">Rentals AW</span>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6">Redefiniendo la hospitalidad moderna. Estancias cortas con estándares de hotel y calidez de hogar.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Facebook" class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="TikTok" class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Explorar</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="propiedades.html" class="hover:text-primary">Todas las propiedades</a></li>
+                        <li><a href="#" class="hover:text-primary">Experiencias</a></li>
+                        <li><a href="nosotros.html" class="hover:text-primary">Nuestra Historia</a></li>
+                        <li><a href="#" class="hover:text-primary">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Propietarios</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="propietarios.html" class="hover:text-primary">Administración</a></li>
+                        <li><a href="#" class="hover:text-primary">Diseño de Interiores</a></li>
+                        <li><a href="#" class="hover:text-primary">Casos de Éxito</a></li>
+                        <li><a href="contacto.html" class="hover:text-primary">Contacto Comercial</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-1 text-primary"></i>
+                            <a href="https://maps.app.goo.gl/FvkN6r1BV8nMGjE97" class="hover:text-primary">Vía España 3, Panamá, Provincia de Panamá, Panamá</a>
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-primary"></i>
+                            <a href="mailto:hola@rentalsaw.com" class="hover:text-primary">hola@rentalsaw.com</a>
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-primary"></i>
+                            <a href="tel:+50763554238" class="hover:text-primary">+507 6355-4238</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+                <p>&copy; 2026 Rentals AW. Todos los derechos reservados.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="privacidad.html" class="hover:text-primary">Política de Privacidad</a>
+                    <a href="terminos.html" class="hover:text-primary">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/50763554238?text=Hola!%20Estoy%20interesado%20en%20The%20Loft%20Downtown" target="_blank" class="fixed bottom-6 right-6 z-50 group">
+        <div class="relative">
+            <div class="whatsapp-pulse absolute inset-0 bg-[#25D366] rounded-full"></div>
+            <div class="relative bg-[#25D366] w-16 h-16 rounded-full flex items-center justify-center text-white text-3xl shadow-xl hover:bg-[#20bd5a] transition transform hover:scale-110">
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div class="absolute right-full top-1/2 transform -translate-y-1/2 mr-4 bg-white text-dark px-4 py-2 rounded-lg shadow-lg text-sm font-bold opacity-0 group-hover:opacity-100 transition whitespace-nowrap pointer-events-none">
+                ¡Pregunta por este apartamento!
+                <div class="absolute top-1/2 -right-1 transform -translate-y-1/2 w-2 h-2 bg-white rotate-45"></div>
+            </div>
+        </div>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preguntas Frecuentes | FAQ | Rentals AW Panamá</title>
+    <meta name="description"
+        content="Encuentra respuestas sobre reservas, check-in, políticas de cancelación y gestión de propiedades en Panamá. FAQ completa de Rentals AW.">
+    <meta name="keywords" content="faq rentals aw, preguntas frecuentes airbnb panama, politica cancelacion, check in">
+    <link rel="canonical" href="https://rentalsaw.com/faq.html">
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo hago una reserva?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puedes hacer una reserva directamente desde nuestra página de propiedades seleccionando las fechas y siguiendo el proceso de checkout. También puedes contactarnos por WhatsApp al +507 6355-4238 para recibir asistencia personalizada. Requerimos un depósito del 50% para confirmar la reserva."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es el horario de check-in y check-out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El check-in es a partir de las 3:00 PM y el check-out es hasta las 11:00 AM. Si necesitas un horario diferente, contáctanos con anticipación y haremos todo lo posible por acomodarte según disponibilidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la política de cancelación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ofrecemos cancelación flexible: reembolso completo si cancelas 7 días antes del check-in. Cancelación entre 7 y 3 días: reembolso del 50%. Menos de 3 días: no hay reembolso. Para estadías de más de 28 noches, aplican términos diferentes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la comisión de Rentals AW para propietarios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nuestra comisión es del 20% sobre los ingresos generados. Esto incluye: fotografía profesional, publicación en múltiples plataformas, gestión de reservas, atención al huésped 24/7, limpieza profesional, mantenimiento y reportes mensuales detallados. No hay cuotas mensuales ni costos ocultos."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563EB',
+                        dark: '#0F172A',
+                        light: '#F8FAFC',
+                        accent: '#3B82F6',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-light text-dark overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer"
+                    onclick="window.location.href='index.html'">
+                    <div
+                        class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white font-bold text-xl">
+                        R</div>
+                    <span class="font-bold text-2xl tracking-tight text-dark">Rentals <span
+                            class="text-primary">AW</span></span>
+                </div>
+
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary transition font-medium">Inicio</a>
+                    <a href="propiedades.html"
+                        class="text-gray-600 hover:text-primary transition font-medium">Estadías</a>
+                    <a href="propietarios.html" class="text-gray-600 hover:text-primary transition font-medium">Para
+                        Propietarios</a>
+                    <a href="faq.html" class="text-primary font-medium">FAQ</a>
+                    <a href="sobrenosotros.html" class="text-gray-600 hover:text-primary transition font-medium">Sobre
+                        Nosotros</a>
+                    <a href="contacto.html"
+                        class="bg-dark text-white px-6 py-2.5 rounded-full hover:bg-primary transition shadow-lg">Contacto</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" aria-label="Abrir menú"
+                        class="text-dark hover:text-primary focus-visible:ring-2 focus-visible:ring-primary rounded-lg p-1">
+                        <i class="fa-solid fa-bars text-2xl" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1 shadow-lg">
+                <a href="index.html"
+                    class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Inicio</a>
+                <a href="propiedades.html"
+                    class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Estadías</a>
+                <a href="propietarios.html"
+                    class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Soy
+                    Propietario</a>
+                <a href="faq.html"
+                    class="block px-3 py-3 text-base font-medium text-primary bg-gray-50 rounded-md">FAQ</a>
+                <a href="contacto.html"
+                    class="block px-3 py-3 text-base font-medium text-white bg-primary rounded-md mt-2 text-center">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 bg-dark text-white">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-dark"></div>
+        </div>
+
+        <div class="relative max-w-4xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6" data-aos="fade-up">
+                Preguntas <span class="text-gradient">Frecuentes</span>
+            </h1>
+            <p class="text-xl text-gray-300 mb-8" data-aos="fade-up" data-aos-delay="100">
+                Encuentra respuestas a todo lo que necesitas saber sobre Rentals AW
+            </p>
+
+            <!-- Search Box -->
+            <div class="relative max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                <input type="text" placeholder="Buscar preguntas..."
+                    class="w-full bg-white/10 backdrop-blur border border-white/20 rounded-full px-6 py-4 pl-14 text-white placeholder-gray-400 focus:outline-none focus:border-primary transition">
+                <i
+                    class="fa-solid fa-magnifying-glass absolute left-5 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Categories -->
+    <section class="py-12 px-4 bg-white border-b border-gray-100">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-wrap justify-center gap-4" data-aos="fade-up">
+                <a href="#huespedes"
+                    class="flex items-center gap-2 px-6 py-3 bg-light rounded-full hover:bg-primary hover:text-white transition group">
+                    <i class="fa-solid fa-user text-primary group-hover:text-white transition"></i>
+                    <span class="font-medium">Para Huéspedes</span>
+                </a>
+                <a href="#propietarios"
+                    class="flex items-center gap-2 px-6 py-3 bg-light rounded-full hover:bg-primary hover:text-white transition group">
+                    <i class="fa-solid fa-house-user text-primary group-hover:text-white transition"></i>
+                    <span class="font-medium">Para Propietarios</span>
+                </a>
+                <a href="#reservas"
+                    class="flex items-center gap-2 px-6 py-3 bg-light rounded-full hover:bg-primary hover:text-white transition group">
+                    <i class="fa-solid fa-calendar-check text-primary group-hover:text-white transition"></i>
+                    <span class="font-medium">Reservas</span>
+                </a>
+                <a href="#general"
+                    class="flex items-center gap-2 px-6 py-3 bg-light rounded-full hover:bg-primary hover:text-white transition group">
+                    <i class="fa-solid fa-circle-info text-primary group-hover:text-white transition"></i>
+                    <span class="font-medium">General</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <section class="py-16 px-4 bg-light">
+        <div class="max-w-4xl mx-auto">
+
+            <!-- Para Huéspedes -->
+            <div id="huespedes" class="mb-16" data-aos="fade-up">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
+                        <i class="fa-solid fa-user text-primary text-xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold">Para Huéspedes</h2>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="faq-item">
+                        <div class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition">
+                            <h3 class="font-semibold pr-4">¿Cómo hago una reserva?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Puedes hacer una reserva directamente desde nuestra página de propiedades seleccionando
+                                las fechas y siguiendo el proceso de checkout. También puedes contactarnos por WhatsApp
+                                al +507 6355-4238 para recibir asistencia personalizada. Requerimos un depósito del 50%
+                                para confirmar la reserva.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Cuál es el horario de check-in y check-out?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                El check-in es a partir de las 3:00 PM y el check-out es hasta las 11:00 AM. Si
+                                necesitas un horario diferente, contáctanos con anticipación y haremos todo lo posible
+                                por acomodarte según disponibilidad.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Se permite el registro de mascotas?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Algunas de nuestras propiedades son pet-friendly. Debes consultar la descripción de cada
+                                propiedad o contactarnos directamente. Se aplica un depósito adicional reembolsable de
+                                $100 por mascota y una tarifa de limpieza extra de $30.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Qué incluye la estadía?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Todas nuestras propiedades incluyen: WiFi de alta velocidad, ropa de cama y toallas,
+                                amenities básicos (jabón, champú), cocina equipada, aire acondicionado, y limpieza
+                                previa al check-in. Algunas propiedades incluyen servicios adicionales como parking o
+                                gimnasio.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Hay estacionamiento disponible?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                La mayoría de nuestras propiedades cuentan con estacionamiento incluido o disponible
+                                cerca. Verifica los detalles específicos en la página de cada propiedad. En caso de no
+                                tener estacionamiento privado, te proporcionamos opciones de parking cercanos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Para Propietarios -->
+            <div id="propietarios" class="mb-16" data-aos="fade-up">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
+                        <i class="fa-solid fa-house-user text-primary text-xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold">Para Propietarios</h2>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="faq-item">
+                        <div class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition">
+                            <h3 class="font-semibold pr-4">¿Cuál es la comisión de Rentals AW?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Nuestra comisión es del 20% sobre los ingresos generados. Esto incluye: fotografía
+                                profesional, publicación en múltiples plataformas, gestión de reservas, atención al
+                                huésped 24/7, limpieza profesional, mantenimiento y reportes mensuales detallados. No
+                                hay cuotas mensuales ni costos ocultos.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Con qué frecuencia recibo los pagos?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Realizamos pagos mensuales entre los días 5 y 10 de cada mes. Recibirás un reporte
+                                detallado con todas las estadías, ingresos, gastos de mantenimiento y tu neto a recibir.
+                                Los pagos se hacen vía transferencia bancaria.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Qué pasa si hay daños en mi propiedad?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Todos los huéspedes deben dejar un depósito de seguridad reembolsable. Además, contamos
+                                con seguro de cobertura amplia para todas las propiedades gestionadas. En caso de daños,
+                                nos encargamos de la reparación utilizando el depósito o el seguro según corresponda.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Puedo usar mi propiedad cuando quiera?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                ¡Por supuesto! Solo necesitas bloquear las fechas con al menos 30 días de anticipación
+                                para garantizar que no haya reservas conflictivas. Tu propiedad sigue siendo tuya y
+                                puedes disfrutarla cuando lo desees.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Cuánto tiempo tarda en empezar a generar ingresos?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Una vez firmado el contrato, tu propiedad estará lista para recibir huéspedes en 1-2
+                                semanas. Este tiempo incluye la sesión fotográfica, preparación del espacio, y
+                                publicación en plataformas. Generalmente comenzamos a recibir reservas inmediatamente
+                                después de la publicación.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reservas -->
+            <div id="reservas" class="mb-16" data-aos="fade-up">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
+                        <i class="fa-solid fa-calendar-check text-primary text-xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold">Reservas y Pagos</h2>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="faq-item">
+                        <div class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition">
+                            <h3 class="font-semibold pr-4">¿Cuál es la política de cancelación?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Ofrecemos cancelación flexible: reembolso completo si cancelas 7 días antes del
+                                check-in. Cancelación entre 7 y 3 días: reembolso del 50%. Menos de 3 días: no hay
+                                reembolso. Para estadías de más de 28 noches, aplican términos diferentes.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Qué métodos de pago aceptan?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Aceptamos transferencias bancarias, depósitos, Yappy, y pagos con tarjeta de
+                                crédito/débito a través de nuestra pasarela segura. Para reservas internacionales,
+                                también aceptamos Wise y PayPal.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Hay estadía mínima?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                La mayoría de nuestras propiedades tienen una estadía mínima de 2 noches. Durante
+                                temporadas altas (Navidad, Semana Santa, feriados), la estadía mínima puede ser de 3-5
+                                noches. Algunas propiedades de lujo requieren mínimo de 3 noches todo el año.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Puedo extender mi estadía una vez ahí?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Sí, siempre y cuando la propiedad esté disponible. Contáctanos con al menos 24 horas de
+                                anticipación a tu check-out original y te confirmaremos la disponibilidad. El pago de la
+                                extensión se procesa inmediatamente.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- General -->
+            <div id="general" data-aos="fade-up">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
+                        <i class="fa-solid fa-circle-info text-primary text-xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold">Información General</h2>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="faq-item">
+                        <div class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition">
+                            <h3 class="font-semibold pr-4">¿Dónde están ubicadas las propiedades?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Nuestras propiedades están ubicadas estratégicamente en las mejores zonas de Panamá:
+                                Centro Histórico (Casco Viejo), Zona Financiera (Obarrio, Marbella), y Zona Norte (Costa
+                                del Este, Santa María). Todas están cerca de restaurantes, transporte y atracciones
+                                principales.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Ofrecen descuentos para estadías largas?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Sí, ofrecemos descuentos especiales: 10% de descuento para estadías de 7+ noches, 15%
+                                para 14+ noches, y 20% para estadías mensuales (28+ noches). Los descuentos se aplican
+                                automáticamente al momento de la reserva.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Cómo puedo contactar a soporte?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Estamos disponibles 24/7 vía WhatsApp al +507 6355-4238. También puedes escribirnos a
+                                hola@rentalsaw.com o usar el formulario de contacto en nuestra web. Para emergencias
+                                durante tu estadía, proporcionamos un número de contacto directo en tu confirmación de
+                                reserva.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div
+                            class="faq-question p-6 flex justify-between items-center hover:bg-gray-50 transition border-t border-gray-100">
+                            <h3 class="font-semibold pr-4">¿Trabajan con empresas para alojamiento corporativo?</h3>
+                            <i class="fa-solid fa-chevron-down text-gray-400 faq-icon"></i>
+                        </div>
+                        <div class="faq-answer px-6">
+                            <p class="text-gray-600 pb-6">
+                                Sí, ofrecemos tarifas especiales para empresas y alojamiento corporativo. Contamos con
+                                convenios con varias empresas locales e internacionales. Si necesitas alojamiento para
+                                empleados o ejecutivos, contáctanos para una propuesta personalizada.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Still Have Questions -->
+    <section class="py-20 px-4 bg-dark text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6" data-aos="fade-up">
+                ¿No encontraste lo que buscabas?
+            </h2>
+            <p class="text-xl text-gray-300 mb-8" data-aos="fade-up" data-aos-delay="100">
+                Nuestro equipo está listo para ayudarte con cualquier duda adicional
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="200">
+                <a href="https://wa.me/50763554238" target="_blank"
+                    class="bg-[#25D366] hover:bg-[#20bd5a] text-white px-8 py-4 rounded-full font-bold shadow-lg transition transform hover:-translate-y-1">
+                    <i class="fa-brands fa-whatsapp mr-2"></i> WhatsApp
+                </a>
+                <a href="contacto.html"
+                    class="bg-primary hover:bg-blue-600 text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-blue-500/30 transition transform hover:-translate-y-1">
+                    Formulario de contacto
+                </a>
+                <a href="mailto:hola@rentalsaw.com"
+                    class="bg-transparent border-2 border-white/30 text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition">
+                    <i class="fa-solid fa-envelope mr-2"></i> Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-4 cursor-pointer"
+                        onclick="window.location.href='index.html'">
+                        <div
+                            class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-bold">
+                            R</div>
+                        <span class="font-bold text-xl text-dark">Rentals AW</span>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6">Redefiniendo la hospitalidad moderna. Estancias cortas con
+                        estándares de hotel y calidez de hogar.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" aria-label="Instagram"
+                            class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i
+                                class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Facebook"
+                            class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i
+                                class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="TikTok"
+                            class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i
+                                class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Explorar</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="propiedades.html" class="hover:text-primary">Todas las propiedades</a></li>
+                        <li><a href="sobrenosotros.html" class="hover:text-primary">Sobre Nosotros</a></li>
+                        <li><a href="#" class="hover:text-primary">Experiencias</a></li>
+                        <li><a href="nosotros.html" class="hover:text-primary">Nuestra Historia</a></li>
+                        <li><a href="#" class="hover:text-primary">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Propietarios</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="propietarios.html" class="hover:text-primary">Administración</a></li>
+                        <li><a href="#" class="hover:text-primary">Diseño de Interiores</a></li>
+                        <li><a href="#" class="hover:text-primary">Casos de Éxito</a></li>
+                        <li><a href="contacto.html" class="hover:text-primary">Contacto Comercial</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-1 text-primary"></i>
+                            <a href="https://maps.app.goo.gl/FvkN6r1BV8nMGjE97" class="hover:text-primary">Vía España 3,
+                                Panamá, Provincia de Panamá, Panamá</a>
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-primary"></i>
+                            <a href="mailto:hola@rentalsaw.com" class="hover:text-primary">hola@rentalsaw.com</a>
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-primary"></i>
+                            <a href="tel:+50763554238" class="hover:text-primary">+507 6355-4238</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+                <p>&copy; 2026 Rentals AW. Todos los derechos reservados.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="privacidad.html" class="hover:text-primary">Política de Privacidad</a>
+                    <a href="terminos.html" class="hover:text-primary">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/50763554238" target="_blank" class="fixed bottom-6 right-6 z-50 group">
+        <div class="relative">
+            <div class="whatsapp-pulse absolute inset-0 bg-[#25D366] rounded-full"></div>
+            <div
+                class="relative bg-[#25D366] w-16 h-16 rounded-full flex items-center justify-center text-white text-3xl shadow-xl hover:bg-[#20bd5a] transition transform hover:scale-110">
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div
+                class="absolute right-full top-1/2 transform -translate-y-1/2 mr-4 bg-white text-dark px-4 py-2 rounded-lg shadow-lg text-sm font-bold opacity-0 group-hover:opacity-100 transition whitespace-nowrap pointer-events-none">
+                ¿Tienes dudas? ¡Escríbenos!
+                <div class="absolute top-1/2 -right-1 transform -translate-y-1/2 w-2 h-2 bg-white rotate-45"></div>
+            </div>
+        </div>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Propiedades Airbnb | Administración en Panamá | Rentals AW</title>
+    <meta name="description"
+        content="Gestión integral de propiedades en Panamá para Airbnb y Booking. Fotografía profesional, marketing, limpieza hotelera y atención 24/7. Aumenta tus ingresos un 40%.">
+    <meta name="keywords"
+        content="gestion propiedades panama, administracion airbnb, property management panama, alquiler vacacional">
+    <link rel="canonical" href="https://rentalsaw.com/propietarios.html">
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Gestión de Propiedades - Rentals AW",
+      "description": "Gestión integral de propiedades para alquileres vacacionales en Panamá",
+      "provider": {
+        "@type": "LodgingBusiness",
+        "name": "Rentals AW",
+        "telephone": "+507-6355-4238",
+        "email": "hola@rentalsaw.com"
+      },
+      "areaServed": "Panamá",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de Gestión",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Fotografía Profesional"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Marketing Multiplataforma"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Limpieza Hotelera"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Atención 24/7"
+            }
+          }
+        ]
+      }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563EB',
+                        dark: '#0F172A',
+                        light: '#F8FAFC',
+                        accent: '#3B82F6',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-light text-dark overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer"
+                    onclick="window.location.href='index.html'">
+                    <div
+                        class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white font-bold text-xl">
+                        R</div>
+                    <span class="font-bold text-2xl tracking-tight text-dark">Rentals <span
+                            class="text-primary">AW</span></span>
+                </div>
+
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary transition font-medium">Inicio</a>
+                    <a href="propiedades.html"
+                        class="text-gray-600 hover:text-primary transition font-medium">Estadías</a>
+                    <a href="propietarios.html" class="text-primary font-medium">Para Propietarios</a>
+                    <a href="faq.html" class="text-gray-600 hover:text-primary transition font-medium">FAQ</a>
+                    <a href="sobrenosotros.html" class="text-gray-600 hover:text-primary transition font-medium">Sobre
+                        Nosotros</a>
+                    <a href="contacto.html"
+                        class="bg-dark text-white px-6 py-2.5 rounded-full hover:bg-primary transition shadow-lg">Contacto</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" aria-label="Abrir menú"
+                        class="text-dark hover:text-primary focus-visible:ring-2 focus-visible:ring-primary rounded-lg p-1">
+                        <i class="fa-solid fa-bars text-2xl" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1 shadow-lg">
+                <a href="index.html"
+                    class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Inicio</a>
+                <a href="propiedades.html"
+                    class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Estadías</a>
+                <a href="propietarios.html"
+                    class="block px-3 py-3 text-base font-medium text-primary bg-gray-50 rounded-md">Soy Propietario</a>
+                <a href="faq.html"
+                    class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">FAQ</a>
+                <a href="contacto.html"
+                    class="block px-3 py-3 text-base font-medium text-white bg-primary rounded-md mt-2 text-center">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 bg-dark text-white overflow-hidden">
+        <div
+            class="absolute top-0 right-0 w-96 h-96 bg-primary opacity-10 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 w-96 h-96 bg-accent opacity-10 rounded-full blur-3xl transform -translate-x-1/2 translate-y-1/2">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <span
+                        class="inline-block py-1 px-4 rounded-full bg-white/10 backdrop-blur border border-white/20 text-sm font-medium mb-6">
+                        GESTIÓN INTEGRAL DE PROPIEDADES
+                    </span>
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                        Monetiza tu propiedad <br>
+                        <span class="text-gradient">sin estrés.</span>
+                    </h1>
+                    <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                        Nos encargamos de todo. Desde la fotografía profesional y el marketing en Airbnb,
+                        hasta la limpieza, mantenimiento y atención al huésped 24/7.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#calculadora"
+                            class="bg-primary hover:bg-blue-600 text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-blue-500/30 transition transform hover:-translate-y-1 text-center">
+                            Calcular mis ganancias
+                        </a>
+                        <a href="https://wa.me/50763554238?text=Hola!%20Estoy%20interesado%20en%20gestionar%20mi%20propiedad"
+                            target="_blank"
+                            class="bg-transparent border-2 border-white/30 text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition text-center">
+                            Hablar con un asesor
+                        </a>
+                    </div>
+                </div>
+                <div class="relative" data-aos="fade-left">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-792004698326853404/original/90a8946b-ea1f-499a-842a-e3d6169972dd.jpeg?im_w=1200"
+                            alt="Propietario feliz" class="w-full">
+                        <div
+                            class="absolute bottom-6 left-6 right-6 bg-black/75 backdrop-blur-md border border-white/20 p-4 rounded-xl">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-sm text-gray-300">Ingresos promedio mensuales</span>
+                                <span class="text-green-300 text-xs font-bold">+40% vs mercado</span>
+                            </div>
+                            <div class="text-3xl font-bold text-white">$4,250 USD</div>
+                        </div>
+                    </div>
+                    <!-- Stats Badge -->
+                    <div class="absolute -bottom-6 -left-6 bg-white text-dark p-4 rounded-xl shadow-xl"
+                        data-aos="zoom-in" data-aos-delay="300">
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                                <i class="fa-solid fa-chart-line text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500">Tasa de ocupación</p>
+                                <p class="text-2xl font-bold">85%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Grid -->
+    <section class="py-20 px-4 bg-light">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">¿Por qué elegirnos?</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">Transformamos tu propiedad en un activo rentable sin que
+                    tengas que preocuparte por nada.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Benefit 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition border border-gray-100 group"
+                    data-aos="fade-up">
+                    <div
+                        class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary transition">
+                        <i class="fa-solid fa-camera text-2xl text-primary group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Fotografía Profesional</h3>
+                    <p class="text-gray-500">Sesión fotográfica profesional con fotógrafo experto en inmuebles para
+                        maximizar el impacto de tu anuncio.</p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition border border-gray-100 group"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary transition">
+                        <i class="fa-solid fa-bullhorn text-2xl text-primary group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Marketing Multiplataforma</h3>
+                    <p class="text-gray-500">Publicación y gestión en Airbnb, Booking, VRBO y más. Optimización SEO y
+                        campañas publicitarias.</p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition border border-gray-100 group"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary transition">
+                        <i class="fa-solid fa-sack-dollar text-2xl text-primary group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Precios Dinámicos</h3>
+                    <p class="text-gray-500">Algoritmos avanzados que ajustan precios automáticamente según demanda,
+                        temporada y eventos.</p>
+                </div>
+
+                <!-- Benefit 4 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition border border-gray-100 group"
+                    data-aos="fade-up">
+                    <div
+                        class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary transition">
+                        <i class="fa-solid fa-broom text-2xl text-primary group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Limpieza Hotelera</h3>
+                    <p class="text-gray-500">Servicio de limpieza profesional tipo hotel después de cada estadía. Ropa
+                        de cama y amenities premium.</p>
+                </div>
+
+                <!-- Benefit 5 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition border border-gray-100 group"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary transition">
+                        <i class="fa-solid fa-headset text-2xl text-primary group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Atención 24/7</h3>
+                    <p class="text-gray-500">Soporte al huésped las 24 horas, 7 días a la semana. Tú no recibes llamadas
+                        en medio de la noche.</p>
+                </div>
+
+                <!-- Benefit 6 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition border border-gray-100 group"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary transition">
+                        <i
+                            class="fa-solid fa-shield-halved text-2xl text-primary group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Seguridad Total</h3>
+                    <p class="text-gray-500">Verificación de huéspedes, depósitos de seguridad y seguros de cobertura
+                        completa para tu propiedad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section id="calculadora" class="py-20 px-4 bg-dark text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-primary opacity-5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-accent opacity-5 rounded-full blur-3xl"></div>
+
+        <div class="max-w-5xl mx-auto relative z-10">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Calcula tus ganancias</h2>
+                <p class="text-gray-400">Descubre cuánto podrías ganar con tu propiedad</p>
+            </div>
+
+            <div class="bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-8 md:p-12" data-aos="zoom-in">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Tipo de propiedad</label>
+                        <select id="property-type"
+                            class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-primary">
+                            <option value="apartment" class="text-dark">Apartamento</option>
+                            <option value="house" class="text-dark">Casa</option>
+                            <option value="penthouse" class="text-dark">Penthouse</option>
+                            <option value="studio" class="text-dark">Estudio</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Habitaciones</label>
+                        <select id="bedrooms"
+                            class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-primary">
+                            <option value="1" class="text-dark">1 habitación</option>
+                            <option value="2" class="text-dark">2 habitaciones</option>
+                            <option value="3" class="text-dark">3 habitaciones</option>
+                            <option value="4" class="text-dark">4+ habitaciones</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Ubicación</label>
+                        <select id="location"
+                            class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-primary">
+                            <option value="downtown" class="text-dark">Centro Histórico</option>
+                            <option value="financial" class="text-dark">Zona Financiera</option>
+                            <option value="north" class="text-dark">Zona Norte</option>
+                            <option value="other" class="text-dark">Otra zona</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="text-center md:text-left">
+                        <p class="text-gray-400 mb-2">Ganancia mensual estimada</p>
+                        <div class="text-5xl md:text-6xl font-bold text-gradient mb-2" id="estimated-earnings">$2,800
+                        </div>
+                        <p class="text-sm text-gray-500">*Estimación basada en ocupación del 75%</p>
+                    </div>
+                    <div class="text-center md:text-right">
+                        <a href="https://wa.me/50763554238?text=Hola!%20Vi%20la%20calculadora%20y%20quiero%20saber%20más%20sobre%20gestionar%20mi%20propiedad"
+                            target="_blank"
+                            class="inline-block bg-primary hover:bg-blue-600 text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-blue-500/30 transition transform hover:-translate-y-1">
+                            Recibir propuesta detallada
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="py-20 px-4 bg-light">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">¿Cómo funciona?</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">En 4 simples pasos, tu propiedad estará generando ingresos
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="process-step text-center" data-aos="fade-up">
+                    <div
+                        class="w-20 h-20 bg-primary rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-6 shadow-lg shadow-blue-500/30 relative z-10">
+                        1</div>
+                    <h3 class="text-xl font-bold mb-3">Evaluación</h3>
+                    <p class="text-gray-500">Visitamos tu propiedad y te presentamos un análisis de mercado
+                        personalizado.</p>
+                </div>
+
+                <div class="process-step text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="w-20 h-20 bg-primary rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-6 shadow-lg shadow-blue-500/30 relative z-10">
+                        2</div>
+                    <h3 class="text-xl font-bold mb-3">Preparación</h3>
+                    <p class="text-gray-500">Fotografía profesional, staging y optimización del espacio para huéspedes.
+                    </p>
+                </div>
+
+                <div class="process-step text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="w-20 h-20 bg-primary rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-6 shadow-lg shadow-blue-500/30 relative z-10">
+                        3</div>
+                    <h3 class="text-xl font-bold mb-3">Publicación</h3>
+                    <p class="text-gray-500">Creamos anuncios optimizados en todas las plataformas de alquiler.</p>
+                </div>
+
+                <div class="process-step text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div
+                        class="w-20 h-20 bg-primary rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-6 shadow-lg shadow-blue-500/30 relative z-10">
+                        4</div>
+                    <h3 class="text-xl font-bold mb-3">Gestión</h3>
+                    <p class="text-gray-500">Nos encargamos de todo mientras tú recibes tus ingresos mensualmente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Lo que dicen nuestros propietarios</h2>
+                <div class="h-1 w-20 bg-primary mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-light p-8 rounded-3xl border border-gray-100" data-aos="fade-up">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"Desde que entregué mi departamento a Rentals AW, mis ingresos
+                        subieron un 40% y yo no tengo que mover un dedo. ¡Altamente recomendados!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?u=20" alt="Propietario" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h4 class="font-bold text-dark">Lucía Fernández</h4>
+                            <p class="text-xs text-gray-400">Propietaria desde 2023</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light p-8 rounded-3xl border border-primary/20" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"El equipo de Rentals AW es excepcional. Mi propiedad está
+                        siempre impecable y los huéspedes están felices. Un servicio de primer nivel."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?u=21" alt="Propietario" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h4 class="font-bold text-dark">Carlos Mendoza</h4>
+                            <p class="text-xs text-gray-400">Propietario desde 2022</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-light p-8 rounded-3xl border border-gray-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"Pasé de tener mi apartamento vacío a tener ingresos
+                        constantes. La plataforma de reportes es muy clara y los pagos siempre puntuales."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?u=22" alt="Propietario" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h4 class="font-bold text-dark">Ana María Torres</h4>
+                            <p class="text-xs text-gray-400">Propietaria desde 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 bg-primary text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6" data-aos="fade-up">
+                ¿Listo para empezar?
+            </h2>
+            <p class="text-xl text-blue-100 mb-8" data-aos="fade-up" data-aos-delay="100">
+                Agenda una evaluación gratuita de tu propiedad sin compromiso.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="200">
+                <a href="https://wa.me/50763554238?text=Hola!%20Quiero%20agendar%20una%20evaluación%20de%20mi%20propiedad"
+                    target="_blank"
+                    class="bg-white text-primary px-8 py-4 rounded-full font-bold shadow-lg transition transform hover:-translate-y-1">
+                    <i class="fa-brands fa-whatsapp mr-2"></i> Agenda por WhatsApp
+                </a>
+                <a href="contacto.html"
+                    class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition">
+                    Formulario de contacto
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-4 cursor-pointer"
+                        onclick="window.location.href='index.html'">
+                        <div
+                            class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-bold">
+                            R</div>
+                        <span class="font-bold text-xl text-dark">Rentals AW</span>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6">Redefiniendo la hospitalidad moderna. Estancias cortas con
+                        estándares de hotel y calidez de hogar.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" aria-label="Instagram"
+                            class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i
+                                class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Facebook"
+                            class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i
+                                class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="TikTok"
+                            class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i
+                                class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Explorar</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="propiedades.html" class="hover:text-primary">Todas las propiedades</a></li>
+                        <li><a href="sobrenosotros.html" class="hover:text-primary">Sobre Nosotros</a></li>
+                        <li><a href="#" class="hover:text-primary">Experiencias</a></li>
+                        <li><a href="nosotros.html" class="hover:text-primary">Nuestra Historia</a></li>
+                        <li><a href="#" class="hover:text-primary">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Propietarios</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="propietarios.html" class="hover:text-primary">Administración</a></li>
+                        <li><a href="#" class="hover:text-primary">Diseño de Interiores</a></li>
+                        <li><a href="#" class="hover:text-primary">Casos de Éxito</a></li>
+                        <li><a href="contacto.html" class="hover:text-primary">Contacto Comercial</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-1 text-primary"></i>
+                            <a href="https://maps.app.goo.gl/FvkN6r1BV8nMGjE97" class="hover:text-primary">Vía España 3,
+                                Panamá, Provincia de Panamá, Panamá</a>
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-primary"></i>
+                            <a href="mailto:hola@rentalsaw.com" class="hover:text-primary">hola@rentalsaw.com</a>
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-primary"></i>
+                            <a href="tel:+50763554238" class="hover:text-primary">+507 6355-4238</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+                <p>&copy; 2026 Rentals AW. Todos los derechos reservados.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="privacidad.html" class="hover:text-primary">Política de Privacidad</a>
+                    <a href="terminos.html" class="hover:text-primary">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/50763554238?text=Hola!%20Estoy%20interesado%20en%20gestionar%20mi%20propiedad"
+        target="_blank" class="fixed bottom-6 right-6 z-50 group">
+        <div class="relative">
+            <div class="whatsapp-pulse absolute inset-0 bg-[#25D366] rounded-full"></div>
+            <div
+                class="relative bg-[#25D366] w-16 h-16 rounded-full flex items-center justify-center text-white text-3xl shadow-xl hover:bg-[#20bd5a] transition transform hover:scale-110">
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div
+                class="absolute right-full top-1/2 transform -translate-y-1/2 mr-4 bg-white text-dark px-4 py-2 rounded-lg shadow-lg text-sm font-bold opacity-0 group-hover:opacity-100 transition whitespace-nowrap pointer-events-none">
+                ¡Hablemos de tu propiedad!
+                <div class="absolute top-1/2 -right-1 transform -translate-y-1/2 w-2 h-2 bg-white rotate-45"></div>
+            </div>
+        </div>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Calculadora de ganancias
+        const propertyTypeSelect = document.getElementById('property-type');
+        const bedroomsSelect = document.getElementById('bedrooms');
+        const locationSelect = document.getElementById('location');
+        const estimatedEarnings = document.getElementById('estimated-earnings');
+
+        const baseRates = {
+            apartment: { base: 2000, perRoom: 400 },
+            house: { base: 2500, perRoom: 500 },
+            penthouse: { base: 4000, perRoom: 800 },
+            studio: { base: 1500, perRoom: 0 }
+        };
+
+        const locationMultipliers = {
+            downtown: 1.3,
+            financial: 1.2,
+            north: 1.1,
+            other: 1.0
+        };
+
+        function calculateEarnings() {
+            const type = propertyTypeSelect.value;
+            const rooms = parseInt(bedroomsSelect.value);
+            const location = locationSelect.value;
+
+            const baseRate = baseRates[type];
+            const locationMult = locationMultipliers[location];
+
+            const earnings = (baseRate.base + (baseRate.perRoom * rooms)) * locationMult;
+
+            estimatedEarnings.textContent = '$' + earnings.toLocaleString();
+        }
+
+        propertyTypeSelect.addEventListener('change', calculateEarnings);
+        bedroomsSelect.addEventListener('change', calculateEarnings);
+        locationSelect.addEventListener('change', calculateEarnings);
+    </script>
+</body>
+
+</html>

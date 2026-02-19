@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartamentos de Lujo en Alquiler | Panamá | Rentals AW</title>
+    <meta name="description"
+        content="Explora apartamentos de lujo en alquiler en Panamá. Centro Histórico, Casco Viejo, Zona Financiera. WiFi, A/C, parking. Reserva tu estadía perfecta hoy.">
+    <meta name="keywords"
+        content="apartamentos alquiler panama, alquiler vacacional, casco viejo, zona financiera, rentals panama">
+    <link rel="canonical" href="https://rentalsaw.com/propiedades.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563EB',
+                        dark: '#0F172A',
+                        light: '#F8FAFC',
+                        accent: '#3B82F6',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-light text-dark overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer"
+                    onclick="window.location.href='index.html'">
+                    <div
+                        class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white font-bold text-xl">
+                        R</div>
+                    <span class="font-bold text-2xl tracking-tight text-dark">Rentals <span
+                            class="text-primary">AW</span></span>
+                </div>
+
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary transition font-medium">Inicio</a>
+                    <a href="propiedades.html" class="text-primary font-medium">Estadías</a>
+                    <a href="propietarios.html" class="text-gray-600 hover:text-primary transition font-medium">Para
+                        Propietarios</a>
+                    <a href="faq.html" class="text-gray-600 hover:text-primary transition font-medium">FAQ</a>
+                    <a href="sobrenosotros.html" class="text-gray-600 hover:text-primary transition font-medium">Sobre
+                        Nosotros</a>
+                    <a href="contacto.html"
+                        class="bg-dark text-white px-6 py-2.5 rounded-full hover:bg-primary transition shadow-lg">Contacto</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" aria-label="Abrir menú"
+                        class="text-dark hover:text-primary focus-visible:ring-2 focus-visible:ring-primary rounded-lg p-1">
+                        <i class="fa-solid fa-bars text-2xl" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1 shadow-lg">
+                <a href="index.html"
+                    class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Inicio</a>
+                <a href="propiedades.html"
+                    class="block px-3 py-3 text-base font-medium text-primary bg-gray-50 rounded-md">Estadías</a>
+                <a href="propietarios.html"
+                    class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">Soy
+                    Propietario</a>
+                <a href="faq.html"
+                    class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md">FAQ</a>
+                <a href="contacto.html"
+                    class="block px-3 py-3 text-base font-medium text-white bg-primary rounded-md mt-2 text-center">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 bg-dark text-white">
+        <div class="absolute inset-0 overflow-hidden">
+            <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1556466400854824588/original/1801d436-1f98-4a21-9839-cfcb9ef4cd4d.jpeg?im_w=1200"
+                alt="Background" class="w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 bg-gradient-to-b from-dark/80 via-dark/60 to-dark"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6" data-aos="fade-up">
+                Nuestras <span class="text-gradient">Propiedades</span>
+            </h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-8" data-aos="fade-up" data-aos-delay="100">
+                Espacios curados bajo los más altos estándares de diseño y confort. Encuentra tu estadía perfecta.
+            </p>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="sticky top-20 z-40 bg-white shadow-sm border-b border-gray-100 py-4">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-wrap items-center justify-center gap-3">
+                <span class="text-sm text-gray-500 mr-2">Filtrar por:</span>
+                <button
+                    class="filter-btn active px-5 py-2 rounded-full border border-gray-200 text-sm font-medium transition"
+                    data-filter="all">
+                    <i class="fa-solid fa-border-all mr-2"></i>Todas
+                </button>
+                <button class="filter-btn px-5 py-2 rounded-full border border-gray-200 text-sm font-medium transition"
+                    data-filter="downtown">
+                    <i class="fa-solid fa-city mr-2"></i>Centro
+                </button>
+                <button class="filter-btn px-5 py-2 rounded-full border border-gray-200 text-sm font-medium transition"
+                    data-filter="financial">
+                    <i class="fa-solid fa-building mr-2"></i>Zona Financiera
+                </button>
+                <button class="filter-btn px-5 py-2 rounded-full border border-gray-200 text-sm font-medium transition"
+                    data-filter="north">
+                    <i class="fa-solid fa-tree mr-2"></i>Zona Norte
+                </button>
+                <button class="filter-btn px-5 py-2 rounded-full border border-gray-200 text-sm font-medium transition"
+                    data-filter="penthouse">
+                    <i class="fa-solid fa-crown mr-2"></i>Penthouses
+                </button>
+                <button class="filter-btn px-5 py-2 rounded-full border border-gray-200 text-sm font-medium transition"
+                    data-filter="studio">
+                    <i class="fa-solid fa-bed mr-2"></i>Estudios
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Grid -->
+    <section class="py-16 px-4 bg-light">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Property 1 -->
+                <div class="property-card group rounded-3xl overflow-hidden shadow-lg bg-white border border-gray-100"
+                    data-category="downtown" data-aos="fade-up">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1566334745882566649/original/20633c27-5bcc-46fa-88bc-6df5975d8468.jpeg?im_w=1200"
+                            alt="The Loft Downtown" width="600" height="400" loading="lazy"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                            <i class="fa-solid fa-star text-yellow-400"></i> 4.98
+                        </div>
+                        <div
+                            class="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                            POPULAR
+                        </div>
+                        <div
+                            class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/60 to-transparent p-4 opacity-0 group-hover:opacity-100 transition-opacity">
+                            <span class="text-white text-sm font-medium">Ver detalles <i
+                                    class="fa-solid fa-arrow-right ml-1"></i></span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-medium text-primary bg-blue-50 px-2 py-1 rounded">Centro
+                                Histórico</span>
+                            <span class="text-xs text-gray-400">• 2 Hab</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">The Loft Downtown</h3>
+                        <p class="text-gray-500 text-sm mb-4">Moderno loft en el corazón de la ciudad. Diseño industrial
+                            con acabados premium.</p>
+                        <div class="flex items-center gap-4 mb-4 text-sm text-gray-500">
+                            <span><i class="fa-solid fa-wifi mr-1"></i> WiFi</span>
+                            <span><i class="fa-solid fa-car mr-1"></i> Parking</span>
+                            <span><i class="fa-solid fa-snowflake mr-1"></i> A/C</span>
+                        </div>
+                        <div class="flex justify-between items-center border-t pt-4 border-gray-100">
+                            <div>
+                                <span class="text-2xl font-bold text-dark">$120</span>
+                                <span class="text-gray-400 text-sm">/ noche</span>
+                            </div>
+                            <a href="propiedad.html"
+                                class="bg-primary text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                                Ver más
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 2 -->
+                <div class="property-card group rounded-3xl overflow-hidden shadow-lg bg-white border border-gray-100"
+                    data-category="financial studio" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1404678574963729594/original/68bd3758-7877-43f8-b227-fda463c93576.jpeg?im_w=1200"
+                            alt="Minimalist Studio" width="600" height="400" loading="lazy"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                            <i class="fa-solid fa-star text-yellow-400"></i> 4.95
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-medium text-primary bg-blue-50 px-2 py-1 rounded">Zona
+                                Financiera</span>
+                            <span class="text-xs text-gray-400">• 1 Hab</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Minimalist Studio</h3>
+                        <p class="text-gray-500 text-sm mb-4">Estudio ejecutivo perfecto para viajes de negocios.
+                            Ubicación estratégica.</p>
+                        <div class="flex items-center gap-4 mb-4 text-sm text-gray-500">
+                            <span><i class="fa-solid fa-wifi mr-1"></i> WiFi</span>
+                            <span><i class="fa-solid fa-dumbbell mr-1"></i> Gym</span>
+                            <span><i class="fa-solid fa-snowflake mr-1"></i> A/C</span>
+                        </div>
+                        <div class="flex justify-between items-center border-t pt-4 border-gray-100">
+                            <div>
+                                <span class="text-2xl font-bold text-dark">$85</span>
+                                <span class="text-gray-400 text-sm">/ noche</span>
+                            </div>
+                            <a href="propiedad.html"
+                                class="bg-primary text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                                Ver más
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 3 -->
+                <div class="property-card group rounded-3xl overflow-hidden shadow-lg bg-white border border-gray-100"
+                    data-category="north penthouse" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1345238590571061427/original/4f321474-fa9a-4ec6-b2ee-fa233c634ce9.jpeg?im_w=1200"
+                            alt="Sky View Penthouse" width="600" height="400" loading="lazy"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                            DESTACADO
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                            <i class="fa-solid fa-star text-yellow-400"></i> 5.0
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-medium text-primary bg-blue-50 px-2 py-1 rounded">Zona
+                                Norte</span>
+                            <span class="text-xs text-gray-400">• 3 Hab</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Sky View Penthouse</h3>
+                        <p class="text-gray-500 text-sm mb-4">Espectacular penthouse con vistas panorámicas. Lujo
+                            absoluto.</p>
+                        <div class="flex items-center gap-4 mb-4 text-sm text-gray-500">
+                            <span><i class="fa-solid fa-wifi mr-1"></i> WiFi</span>
+                            <span><i class="fa-solid fa-water mr-1"></i> Piscina</span>
+                            <span><i class="fa-solid fa-utensils mr-1"></i> Cocina</span>
+                        </div>
+                        <div class="flex justify-between items-center border-t pt-4 border-gray-100">
+                            <div>
+                                <span class="text-2xl font-bold text-dark">$250</span>
+                                <span class="text-gray-400 text-sm">/ noche</span>
+                            </div>
+                            <a href="propiedad.html"
+                                class="bg-primary text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                                Ver más
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 4 -->
+                <div class="property-card group rounded-3xl overflow-hidden shadow-lg bg-white border border-gray-100"
+                    data-category="downtown" data-aos="fade-up">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1468542877963810322/original/b06f4367-c467-452c-8b30-521965a53414.jpeg?im_w=1200"
+                            alt="Urban Retreat" width="600" height="400" loading="lazy"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                            <i class="fa-solid fa-star text-yellow-400"></i> 4.92
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-medium text-primary bg-blue-50 px-2 py-1 rounded">Centro
+                                Histórico</span>
+                            <span class="text-xs text-gray-400">• 2 Hab</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Urban Retreat</h3>
+                        <p class="text-gray-500 text-sm mb-4">Apartamento boutique con diseño único. Cerca de
+                            restaurantes y cultura.</p>
+                        <div class="flex items-center gap-4 mb-4 text-sm text-gray-500">
+                            <span><i class="fa-solid fa-wifi mr-1"></i> WiFi</span>
+                            <span><i class="fa-solid fa-paw mr-1"></i> Pet friendly</span>
+                            <span><i class="fa-solid fa-snowflake mr-1"></i> A/C</span>
+                        </div>
+                        <div class="flex justify-between items-center border-t pt-4 border-gray-100">
+                            <div>
+                                <span class="text-2xl font-bold text-dark">$135</span>
+                                <span class="text-gray-400 text-sm">/ noche</span>
+                            </div>
+                            <a href="propiedad.html"
+                                class="bg-primary text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                                Ver más
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 5 -->
+                <div class="property-card group rounded-3xl overflow-hidden shadow-lg bg-white border border-gray-100"
+                    data-category="financial studio" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1343810970003750757/original/8ef31320-7a23-4718-a611-2a75038598e4.jpeg?im_w=1200"
+                            alt="Executive Suite" width="600" height="400" loading="lazy"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                            <i class="fa-solid fa-star text-yellow-400"></i> 4.89
+                        </div>
+                        <div
+                            class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                            NUEVO
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-medium text-primary bg-blue-50 px-2 py-1 rounded">Zona
+                                Financiera</span>
+                            <span class="text-xs text-gray-400">• 1 Hab</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Executive Suite</h3>
+                        <p class="text-gray-500 text-sm mb-4">Suite ejecutiva con escritorio de trabajo y conexión de
+                            alta velocidad.</p>
+                        <div class="flex items-center gap-4 mb-4 text-sm text-gray-500">
+                            <span><i class="fa-solid fa-wifi mr-1"></i> WiFi</span>
+                            <span><i class="fa-solid fa-briefcase mr-1"></i> Oficina</span>
+                            <span><i class="fa-solid fa-snowflake mr-1"></i> A/C</span>
+                        </div>
+                        <div class="flex justify-between items-center border-t pt-4 border-gray-100">
+                            <div>
+                                <span class="text-2xl font-bold text-dark">$95</span>
+                                <span class="text-gray-400 text-sm">/ noche</span>
+                            </div>
+                            <a href="propiedad.html"
+                                class="bg-primary text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                                Ver más
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 6 -->
+                <div class="property-card group rounded-3xl overflow-hidden shadow-lg bg-white border border-gray-100"
+                    data-category="north" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://a0.muscache.com/im/pictures/miso/Hosting-1343810970003750757/original/6dc921ad-472b-4ad3-b38d-19e4480e4fe6.jpeg?im_w=1200"
+                            alt="Garden Apartment" width="600" height="400" loading="lazy"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                            <i class="fa-solid fa-star text-yellow-400"></i> 4.96
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-medium text-primary bg-blue-50 px-2 py-1 rounded">Zona
+                                Norte</span>
+                            <span class="text-xs text-gray-400">• 2 Hab</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Garden Apartment</h3>
+                        <p class="text-gray-500 text-sm mb-4">Hermoso apartamento con jardín privado. Ideal para
+                            familias.</p>
+                        <div class="flex items-center gap-4 mb-4 text-sm text-gray-500">
+                            <span><i class="fa-solid fa-wifi mr-1"></i> WiFi</span>
+                            <span><i class="fa-solid fa-tree mr-1"></i> Jardín</span>
+                            <span><i class="fa-solid fa-child mr-1"></i> Familiar</span>
+                        </div>
+                        <div class="flex justify-between items-center border-t pt-4 border-gray-100">
+                            <div>
+                                <span class="text-2xl font-bold text-dark">$145</span>
+                                <span class="text-gray-400 text-sm">/ noche</span>
+                            </div>
+                            <a href="propiedad.html"
+                                class="bg-primary text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                                Ver más
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Load More -->
+            <div class="text-center mt-12" data-aos="fade-up">
+                <button
+                    class="inline-flex items-center gap-2 border-2 border-dark text-dark px-8 py-3 rounded-full font-bold hover:bg-dark hover:text-white transition duration-300">
+                    <i class="fa-solid fa-spinner"></i>
+                    Cargar más propiedades
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-dark text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6" data-aos="fade-up">
+                ¿No encuentras lo que buscas?
+            </h2>
+            <p class="text-xl text-gray-300 mb-8" data-aos="fade-up" data-aos-delay="100">
+                Contáctanos y te ayudaremos a encontrar el espacio perfecto para tu estadía.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="200">
+                <a href="contacto.html"
+                    class="bg-primary hover:bg-blue-600 text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-blue-500/30 transition transform hover:-translate-y-1">
+                    Hablar con un asesor
+                </a>
+                <a href="https://wa.me/50763554238" target="_blank"
+                    class="bg-[#25D366] hover:bg-[#20bd5a] text-white px-8 py-4 rounded-full font-bold shadow-lg transition transform hover:-translate-y-1">
+                    <i class="fa-brands fa-whatsapp mr-2"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-4 cursor-pointer"
+                        onclick="window.location.href='index.html'">
+                        <div
+                            class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-bold">
+                            R</div>
+                        <span class="font-bold text-xl text-dark">Rentals AW</span>
+                    </div>
+                    <p class="text-gray-500 text-sm mb-6">Redefiniendo la hospitalidad moderna. Estancias cortas con
+                        estándares de hotel y calidez de hogar.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" aria-label="Instagram"
+                            class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i
+                                class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Facebook"
+                            class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i
+                                class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="TikTok"
+                            class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition"><i
+                                class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Explorar</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="propiedades.html" class="hover:text-primary">Todas las propiedades</a></li>
+                        <li><a href="sobrenosotros.html" class="hover:text-primary">Sobre Nosotros</a></li>
+                        <li><a href="#" class="hover:text-primary">Experiencias</a></li>
+                        <li><a href="nosotros.html" class="hover:text-primary">Nuestra Historia</a></li>
+                        <li><a href="#" class="hover:text-primary">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Propietarios</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="propietarios.html" class="hover:text-primary">Administración</a></li>
+                        <li><a href="#" class="hover:text-primary">Diseño de Interiores</a></li>
+                        <li><a href="#" class="hover:text-primary">Casos de Éxito</a></li>
+                        <li><a href="contacto.html" class="hover:text-primary">Contacto Comercial</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-dark mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-1 text-primary"></i>
+                            <a href="https://maps.app.goo.gl/FvkN6r1BV8nMGjE97" class="hover:text-primary">Vía España 3,
+                                Panamá, Provincia de Panamá, Panamá</a>
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-primary"></i>
+                            <a href="mailto:hola@rentalsaw.com" class="hover:text-primary">hola@rentalsaw.com</a>
+                        </li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-primary"></i>
+                            <a href="tel:+50763554238" class="hover:text-primary">+507 6355-4238</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+                <p>&copy; 2026 Rentals AW. Todos los derechos reservados.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="privacidad.html" class="hover:text-primary">Política de Privacidad</a>
+                    <a href="terminos.html" class="hover:text-primary">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/50763554238" target="_blank" class="fixed bottom-6 right-6 z-50 group">
+        <div class="relative">
+            <div class="whatsapp-pulse absolute inset-0 bg-[#25D366] rounded-full"></div>
+            <div
+                class="relative bg-[#25D366] w-16 h-16 rounded-full flex items-center justify-center text-white text-3xl shadow-xl hover:bg-[#20bd5a] transition transform hover:scale-110">
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div
+                class="absolute right-full top-1/2 transform -translate-y-1/2 mr-4 bg-white text-dark px-4 py-2 rounded-lg shadow-lg text-sm font-bold opacity-0 group-hover:opacity-100 transition whitespace-nowrap pointer-events-none">
+                ¡Agenda tu visita!
+                <div class="absolute top-1/2 -right-1 transform -translate-y-1/2 w-2 h-2 bg-white rotate-45"></div>
+            </div>
+        </div>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
